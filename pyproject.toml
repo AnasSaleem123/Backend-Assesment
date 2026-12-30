@@ -1,0 +1,24 @@
+[project]
+name = "backend-assesment"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Anas Saleem", email = "anassaleem.nexterse@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "django>=6.1.4",
+    "djangorestframework>=3.18.3",
+    "geonamescache>=3.0.2",
+    "numpy>=2.6.0",
+    "requests>=2.34.2",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+backend-assesment = "backend_assesment:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
