@@ -2,6 +2,8 @@
 
 A high-performance **Django 6.1.4** & **Django REST Framework** API that calculates the optimal driving route between any two US locations, identifies the most cost-effective fuel stops within a **500-mile vehicle range**, and computes the total fuel cost assuming **10 MPG**.
 
+- **Loom Demo Video:** https://www.loom.com/share/3cae37561add4864a553a05a5cd86978
+
 ---
 
 ## Route & Fuel Visualization
